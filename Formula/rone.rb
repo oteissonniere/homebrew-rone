@@ -10,10 +10,10 @@ class Rone < Formula
 
   if Hardware::CPU.arm?
     url "https://github.com/oteissonniere/rone/releases/download/v#{version}/rone-v#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "38cba6e4e5eb39b33f13982a8cb097ad3faa8cbef2f81efa3732da729b6f3c96"
+    sha256 "d142c075c2796a585c68337f2b4ee8b7dd12e871818749de77c6311dbddec6d9"
   else
     url "https://github.com/oteissonniere/rone/releases/download/v#{version}/rone-v#{version}-x86_64-apple-darwin.tar.gz"
-    sha256 "785d69e1f3f4ecba7136f12aa3f82216fbab9577183bacfeb50352ff8e51d46f"
+    sha256 "31d62cd6777c7d66d920b5d9efc3fbcd3d8e65195ea46291c9c9dea4a95e2e1f"
   end
 
   def install
