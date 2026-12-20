@@ -16,6 +16,12 @@ class Rone < Formula
     sha256 "0f84fbe841ada9f14c813cbb0b0eb57e92e321121795a31b3b321ecedf4ee1c1"
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/oteissonniere/rone"
+    sha256 arm64_sequoia: "386ecfab856b8130bebbf2e2d789319e3c74599806a7e0d979b2083d82d4802d"
+    sha256 arm64_tahoe:   "869df3014677fcfde81d04a4020224faccb7bbb96c9cbe255330424e5f0dbf9b"
+  end
+
   def install
     bin.install "rone"
     bin.install "presets"
