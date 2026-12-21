@@ -5,21 +5,15 @@
 class Rone < Formula
   desc "Makes System One decision models pleasant to use from the command-line"
   homepage "https://github.com/oteissonniere/rone"
-  version "0.6.3"
+  version "0.6.4"
   license "MIT"
 
   if Hardware::CPU.arm?
     url "https://github.com/oteissonniere/rone/releases/download/v#{version}/rone-v#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "efafe0efaf512c319899279c70ae8a6692e690bf62ee297183e54e2f3a9d0a67"
+    sha256 "e881ec3f34865c0987453e8e5b8c0dba3f52baa3d4984b3525053487a39e7e0a"
   else
     url "https://github.com/oteissonniere/rone/releases/download/v#{version}/rone-v#{version}-x86_64-apple-darwin.tar.gz"
-    sha256 "a5d714caf17880075de9b799e7ff3ca854c0f5beaa9e18317588ab95913d3219"
-  end
-
-  bottle do
-    root_url "https://ghcr.io/v2/oteissonniere/rone"
-    sha256 arm64_sequoia: "d813a895d3a08959581cc43e8aed06e8d564f8a182d341cb012d32a051b2a33f"
-    sha256 arm64_tahoe:   "e015b58c6dcd93160348d690d6b30ab9a0b4939821f2baacddaf21332cbf2413"
+    sha256 "270dfdb86bff4dc93334f843212cd70184b68d891e9c4733f94c88f95ba8e934"
   end
 
   def install
